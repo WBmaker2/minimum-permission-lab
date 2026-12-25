@@ -254,10 +254,10 @@ Create `work/education-webapp-redesign-report.md` after verification with:
 
 ### 지원 Skill 로드 상태
 
-- `$impeccable`: `available`; `/Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md`; 2026-08-30T03:45Z에 읽음. `reference/init.md`, `reference/new-work.md`, `reference/craft-floor.md`도 같은 실행에서 읽었습니다.
-- `$ui-ux-pro-max`: `available`; `/Users/kimhongnyeon/.agents/skills/ui-ux-pro-max/SKILL.md`; 2026-08-30T03:44Z에 읽음. 디자인 시스템 검색과 `ux`·`react`·`react` stack 검색을 실행했습니다.
-- `$redesign-existing-projects`: `available`; `/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md`; 2026-08-30T03:44Z에 읽음.
-- `$imagegen`: `available`; `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`; 2026-08-30T03:44Z에 읽음. 학습 화면에 이미지 import·`<img>`·CSS 배경이 없고 `OPENAI_API_KEY`가 없어 이미지 생성은 실행하지 않습니다.
+- `$impeccable`: `available`; `~/.agents/skills/impeccable/SKILL.md`; 2026-08-30T03:45Z에 읽음. `reference/init.md`, `reference/new-work.md`, `reference/craft-floor.md`도 같은 실행에서 읽었습니다.
+- `$ui-ux-pro-max`: `available`; `~/.agents/skills/ui-ux-pro-max/SKILL.md`; 2026-08-30T03:44Z에 읽음. 디자인 시스템 검색과 `ux`·`react`·`react` stack 검색을 실행했습니다.
+- `$redesign-existing-projects`: `available`; `~/.agents/skills/redesign-existing-projects/SKILL.md`; 2026-08-30T03:44Z에 읽음.
+- `$imagegen`: `available`; `~/.codex/skills/imagegen/SKILL.md`; 2026-08-30T03:44Z에 읽음. 학습 화면에 이미지 import·`<img>`·CSS 배경이 없고 `OPENAI_API_KEY`가 없어 이미지 생성은 실행하지 않습니다.
 
 ### 이번 마감 보완 범위
 
@@ -298,7 +298,7 @@ Create `work/education-webapp-redesign-report.md` after verification with:
 
 - 기본 Playwright `desktop-chromium` 직렬 실행: 10개 중 9개 통과, 모바일 전용 1개 의도적 스킵.
 - 375px 전용 Chromium 직렬 실행: 10개 모두 통과. 320px/375px 가로폭, 키보드 포커스·스크롤, reduced-motion, 전체 학습 흐름, 저장·외부 요청 경계를 포함.
-- canonical `mobile-375` WebKit은 `/Users/kimhongnyeon/Library/Caches/ms-playwright/webkit-2336/pw_run.sh`가 없어 브라우저 시작 전 실패했으며 WebKit 통과로 주장하지 않음.
+- canonical `mobile-375` WebKit은 `~/Library/Caches/ms-playwright/webkit-2336/pw_run.sh`가 없어 브라우저 시작 전 실패했으며 WebKit 통과로 주장하지 않음.
 - `imagegen`은 이미지 자산이 없어 호출하지 않았고, `public/favicon.svg`만 정체성 자산으로 유지.
 - 실제 초등학생 참여, 교사 관찰, VoiceOver/TalkBack 수동 실행은 별도 승인·환경이 필요해 보류. 리디자인 재실행 당시에는 릴리스를 수행하지 않았고, 이후 사용자 요청에 따라 별도 릴리스 절차에서 커밋·푸시·Pages 배포를 완료했습니다. HVC 등록은 수행하지 않음.
 

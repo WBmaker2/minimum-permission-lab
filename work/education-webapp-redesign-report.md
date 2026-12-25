@@ -47,7 +47,7 @@
 - 기본 `playwright.config.ts`의 `desktop-chromium`으로 `npx playwright test --project=desktop-chromium --workers=1` 실행: 9개 통과, 모바일 전용 1개 의도적 스킵.
 - 375px viewport Chromium은 project 이름을 `mobile-375`로 맞춘 일회성 격리 설정(`/private/tmp/minimum-permission-lab-mobile-chromium.config.ts`)으로 전체 10개 통과했으며, 설정 파일은 검증 후 삭제했습니다.
 - 확인 범위: 시작→네 사례→영향→수정→철회→보고서, 키보드 포커스·스크롤 경계, 사례 카드 순서, 320px/375px 가로폭, reduced-motion, 모바일 비교 카드, 업데이트 내역, localStorage opt-in 경계, 외부 요청·권한 요청 부재.
-- canonical `mobile-375` WebKit 프로젝트는 현재 환경에 `/Users/kimhongnyeon/Library/Caches/ms-playwright/webkit-2336/pw_run.sh`가 없어 브라우저 시작 전에 9개가 실행되지 않았습니다. WebKit 통과로 기록하지 않습니다.
+- canonical `mobile-375` WebKit 프로젝트는 현재 환경에 `~/Library/Caches/ms-playwright/webkit-2336/pw_run.sh`가 없어 브라우저 시작 전에 9개가 실행되지 않았습니다. WebKit 통과로 기록하지 않습니다.
 - 별도 headless 시각 캡처 스크립트는 macOS Chromium MachPort 권한 오류로 페이지 시작 전에 종료되었습니다. 제품 흐름 판정은 위 Playwright 테스트 러너 결과와 기존 공개 브라우저 감사 근거로 분리했습니다.
 
 ## 자산·지원 역할
@@ -90,7 +90,7 @@
 - Impeccable detector(`detect.mjs --json`): `[]`.
 - Playwright desktop Chromium 직렬: 10개 중 9개 통과, 모바일 전용 1개 의도적 스킵.
 - 375px Chromium 격리 직렬: 10개 통과. 320px/375px 가로폭, 키보드 포커스·스크롤, reduced-motion, 전체 사례 흐름, 저장·외부 요청 경계를 포함했습니다.
-- canonical WebKit `mobile-375`: `/Users/kimhongnyeon/Library/Caches/ms-playwright/webkit-2336/pw_run.sh` 부재로 브라우저 시작 전 실패. WebKit 통과로 주장하지 않습니다.
+- canonical WebKit `mobile-375`: `~/Library/Caches/ms-playwright/webkit-2336/pw_run.sh` 부재로 브라우저 시작 전 실패. WebKit 통과로 주장하지 않습니다.
 
 ### 현재 보류와 릴리스 경계
 

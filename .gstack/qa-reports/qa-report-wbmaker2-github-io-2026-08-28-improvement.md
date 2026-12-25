@@ -56,7 +56,7 @@
 
 ## 브라우저 환경 한계
 
-`mobile-375` 프로젝트를 별도로 실행한 시도는 제품 assertion 전에 `/Users/kimhongnyeon/Library/Caches/ms-playwright/webkit-2336/pw_run.sh`가 없어 9개가 브라우저 시작 실패했고, 저장소 경계에 관한 브라우저 없는 테스트 1개만 통과했습니다. 따라서 이 시도는 모바일 제품 통과로 집계하지 않았습니다. 데스크톱 Chromium에서 viewport를 320px·375px로 설정한 레이아웃·키보드 검사는 별도 통과 증거로 유지합니다.
+`mobile-375` 프로젝트를 별도로 실행한 시도는 제품 assertion 전에 `~/Library/Caches/ms-playwright/webkit-2336/pw_run.sh`가 없어 9개가 브라우저 시작 실패했고, 저장소 경계에 관한 브라우저 없는 테스트 1개만 통과했습니다. 따라서 이 시도는 모바일 제품 통과로 집계하지 않았습니다. 데스크톱 Chromium에서 viewport를 320px·375px로 설정한 레이아웃·키보드 검사는 별도 통과 증거로 유지합니다.
 
 ## 수동 검증과 실제 사용자 연구의 경계
 

@@ -249,7 +249,7 @@
 | Browser learner path | `npx playwright test e2e/accessibility.spec.ts e2e/full-learning-flow.spec.ts e2e/privacy-safety.spec.ts --project=desktop-chromium --workers=1` | Keyboard order, complete learning path, storage/privacy and no external requests pass |
 | Mobile learner path | `npx playwright test e2e/mobile-reduced-motion.spec.ts --project=mobile-375 --workers=1` | 375px reduced-motion and CTA viewport assertions pass; WebKit is separately reported if unavailable |
 | Size guard | `find src e2e scripts -type f \( -name '*.ts' -o -name '*.tsx' -o -name '*.css' -o -name '*.mjs' \) -exec wc -l {} + | awk '$2 != "total" && $1 >= 500 {print}'` | No output |
-| Impeccable detector | `node /Users/kimhongnyeon/.agents/skills/impeccable/scripts/detect.mjs --json src/components/LearningModelNotice.tsx src/components/PrimaryActionButton.tsx src/features/start/StartScreen.tsx src/features/start/LearningOverview.tsx` | Empty findings or all mechanical findings fixed and documented |
+| Impeccable detector | `node ~/.agents/skills/impeccable/scripts/detect.mjs --json src/components/LearningModelNotice.tsx src/components/PrimaryActionButton.tsx src/features/start/StartScreen.tsx src/features/start/LearningOverview.tsx` | Empty findings or all mechanical findings fixed and documented |
 
 ## Future commit sequence
 

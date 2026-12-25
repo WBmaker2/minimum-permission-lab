@@ -135,7 +135,7 @@
 ### 브라우저 실행 파일 제한
 
 - 실행을 시도한 명령: `./node_modules/.bin/playwright test e2e/mobile-reduced-motion.spec.ts --project=mobile-375 --workers=1`, `./node_modules/.bin/playwright test e2e/accessibility.spec.ts --project=desktop-chromium --workers=1`.
-- 결과: Chromium headless shell과 WebKit 실행 파일이 `/Users/kimhongnyeon/Library/Caches/ms-playwright` 아래에 없어 테스트 전 단계에서 중단되었습니다.
+- 결과: Chromium headless shell과 WebKit 실행 파일이 `~/Library/Caches/ms-playwright` 아래에 없어 테스트 전 단계에서 중단되었습니다.
 - 대응: 브라우저 설치나 캐시 변경은 하지 않았고, MCP Playwright로 같은 assertions를 확인했습니다. 따라서 CLI Playwright를 통과했다고 기록하지 않습니다.
 
 ## 이미지·모션·접근성 경계

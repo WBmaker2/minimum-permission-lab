@@ -139,7 +139,7 @@
 
 - `npx playwright test --project=desktop-chromium --workers=1`: 10개 중 9개 통과, 모바일 전용 1개 의도적 스킵. 단계별 포커스·스크롤, 키보드, 사례·보고서, 업데이트 내역, 저장 경계를 확인했습니다.
 - 375px Chromium 격리 설정으로 같은 e2e 묶음을 직렬 실행: 10개 모두 통과. reduced-motion, 320px·375px 가로폭, 비교 카드, 핵심 버튼 viewport 경계를 포함합니다.
-- 기본 `mobile-375` WebKit 프로젝트는 `/Users/kimhongnyeon/Library/Caches/ms-playwright/webkit-2336/pw_run.sh`가 없어 브라우저 시작 전 9개가 실행되지 않았습니다. 이는 제품 assertion 실패가 아니며 WebKit 통과로 기록하지 않습니다.
+- 기본 `mobile-375` WebKit 프로젝트는 `~/Library/Caches/ms-playwright/webkit-2336/pw_run.sh`가 없어 브라우저 시작 전 9개가 실행되지 않았습니다. 이는 제품 assertion 실패가 아니며 WebKit 통과로 기록하지 않습니다.
 - privacy E2E는 초기·상호작용 전 구간에서 권한 요청과 외부 요청이 없고, opt-in 저장 시 전용 키 경계만 남는 계약을 통과했습니다.
 
 ### 남은 단계와 판정
